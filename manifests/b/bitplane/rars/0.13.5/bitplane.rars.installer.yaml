@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: bitplane.rars
+PackageVersion: 0.13.5
+InstallerType: zip
+NestedInstallerType: portable
+ReleaseDate: '2026-12-20'
+Installers:
+- Architecture: x64
+  NestedInstallerFiles:
+  - RelativeFilePath: rars-0.13.5-windows-x86_64-msvc\rars.exe
+    PortableCommandAlias: rars
+  - RelativeFilePath: rars-0.13.5-windows-x86_64-msvc\unrars.exe
+    PortableCommandAlias: unrars
+  InstallerUrl: https://github.com/bitplane/rars/releases/download/v0.13.5/rars-0.13.5-windows-x86_64-msvc.zip
+  InstallerSha256: 32EA01F30A9542EC41C67CAD6FC3F12BCF3EECC5E5CE14F7F6CFC792D047F6E0
+ManifestType: installer
+ManifestVersion: 1.28.0
